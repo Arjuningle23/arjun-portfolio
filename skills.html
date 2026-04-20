@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Skills and projects — Arjun, Data Analyst." />
+    <title>Skills &amp; Projects | Arjun</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <nav class="nav-inner" aria-label="Primary">
+          <a class="logo" href="index.html">Arjun<span>.</span></a>
+          <div class="nav-links">
+            <a href="skills.html#skills" target="_blank" rel="noopener noreferrer" aria-current="page">Skills</a>
+            <a href="skills.html#projects" target="_blank" rel="noopener noreferrer">Projects</a>
+            <a href="certificates.html" target="_blank" rel="noopener noreferrer">Certificates</a>
+            <a href="contact.html" target="_blank" rel="noopener noreferrer">Contact me</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section id="skills" class="page-section anchor-offset" aria-labelledby="skills-heading">
+          <h1 class="section-title" id="skills-heading">Skills</h1>
+          <p class="lead" style="margin-bottom: 1.5rem">
+            Core capabilities across the analytics stack — from data prep to delivery.
+          </p>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <h3>Data &amp; SQL</h3>
+              <div class="skill-tags">
+                <span class="tag">SQL</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">dbt</span>
+                <span class="tag">ETL concepts</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <h3>Analytics &amp; Programming</h3>
+              <div class="skill-tags">
+                <span class="tag">Python</span>
+                <span class="tag">pandas</span>
+                <span class="tag">Jupyter</span>
+                <span class="tag">Statistics</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <h3>Visualization &amp; BI</h3>
+              <div class="skill-tags">
+                <span class="tag">Tableau</span>
+                <span class="tag">Power BI</span>
+                <span class="tag">Looker</span>
+                <span class="tag">Storytelling</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <h3>Tools &amp; Workflow</h3>
+              <div class="skill-tags">
+                <span class="tag">Git</span>
+                <span class="tag">APIs</span>
+                <span class="tag">Excel</span>
+                <span class="tag">Automation</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="page-section anchor-offset" aria-labelledby="projects-heading">
+          <h2 class="section-title" id="projects-heading">Projects</h2>
+          <p class="lead" style="margin-bottom: 1.5rem">
+            Selected work that highlights analysis, visualization, and stakeholder impact.
+          </p>
+          <div class="projects-list">
+            <article class="project-card">
+              <h3>Revenue &amp; cohort dashboard</h3>
+              <p>
+                Built an executive dashboard tracking MRR, churn, and cohort retention with
+                drill-down by segment. Reduced ad-hoc reporting requests by standardizing KPIs
+                and definitions.
+              </p>
+              <div class="project-meta">
+                <span class="tag">SQL</span>
+                <span class="tag">Tableau</span>
+                <span class="tag">Metrics design</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <h3>Customer funnel deep dive</h3>
+              <p>
+                Analyzed multi-step conversion funnels to find drop-off points; recommended UX and
+                pricing experiments backed by confidence intervals and sample-size guidance.
+              </p>
+              <div class="project-meta">
+                <span class="tag">Python</span>
+                <span class="tag">Statistics</span>
+                <span class="tag">A/B testing</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <h3>Data quality monitoring</h3>
+              <p>
+                Implemented checks and alerts for pipeline freshness and schema drift, with a
+                lightweight scorecard for stakeholders and on-call runbooks for failures.
+              </p>
+              <div class="project-meta">
+                <span class="tag">Python</span>
+                <span class="tag">Airflow</span>
+                <span class="tag">Documentation</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Arjun Portfolio Website.</p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

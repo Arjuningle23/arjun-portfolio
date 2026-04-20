@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Certificates — Arjun, Data Analyst." />
+    <title>Certificates | Arjun</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <nav class="nav-inner" aria-label="Primary">
+          <a class="logo" href="index.html">Arjun<span>.</span></a>
+          <div class="nav-links">
+            <a href="skills.html#skills" target="_blank" rel="noopener noreferrer">Skills</a>
+            <a href="skills.html#projects" target="_blank" rel="noopener noreferrer">Projects</a>
+            <a href="certificates.html" target="_blank" rel="noopener noreferrer" aria-current="page">Certificates</a>
+            <a href="contact.html" target="_blank" rel="noopener noreferrer">Contact me</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section aria-labelledby="cert-heading">
+          <h1 class="section-title" id="cert-heading">Certificates</h1>
+          <p class="lead" style="margin-bottom: 2rem">
+            Professional learning and credentials. Replace the examples below with your own issuers,
+            titles, and dates.
+          </p>
+          <div class="cert-grid">
+            <article class="cert-card">
+              <h3>Google Data Analytics Professional Certificate</h3>
+              <p class="cert-issuer">Google / Coursera</p>
+              <p class="cert-date">Completed — Year</p>
+            </article>
+            <article class="cert-card">
+              <h3>SQL for Data Science</h3>
+              <p class="cert-issuer">University or Platform</p>
+              <p class="cert-date">Completed — Year</p>
+            </article>
+            <article class="cert-card">
+              <h3>Data Visualization with Tableau</h3>
+              <p class="cert-issuer">Tableau / Training provider</p>
+              <p class="cert-date">Completed — Year</p>
+            </article>
+            <article class="cert-card">
+              <h3>Python for Data Analysis</h3>
+              <p class="cert-issuer">Provider name</p>
+              <p class="cert-date">Completed — Year</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Arjun Portfolio Website.</p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

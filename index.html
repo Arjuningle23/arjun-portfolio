@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Arjun — Data Analyst. Portfolio, skills, projects, and contact."
+    />
+    <title>Arjun | Data Analyst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <nav class="nav-inner" aria-label="Primary">
+          <a class="logo" href="index.html">Arjun Portfolio Website<span>.</span></a>
+          <div class="nav-links">
+            <a href="skills.html#skills" target="_blank" rel="noopener noreferrer">Skills</a>
+            <a href="skills.html#projects" target="_blank" rel="noopener noreferrer">Projects</a>
+            <a href="certificates.html" target="_blank" rel="noopener noreferrer">Certificates</a>
+            <a href="contact.html" target="_blank" rel="noopener noreferrer">Contact me</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="home-heading">
+          <p class="hero-badge">Data Analyst</p>
+          <h1 id="home-heading">Hi, I&rsquo;m Arjun</h1>
+          <p class="lead">
+            I turn raw data into clear insights and dashboards that help teams make better,
+            faster decisions.
+          </p>
+        </section>
+
+        <section class="about-grid" aria-labelledby="about-heading">
+          <div class="card">
+            <h2 class="section-title" id="about-heading">About</h2>
+            <p>
+              I am a <strong>Data Analyst</strong> focused on turning data into decisions through
+              clear KPIs, well-structured analysis, and stakeholder-ready reporting. I enjoy
+              cleaning datasets, defining metrics that matter, and building dashboards that make
+              performance easy to understand.
+            </p>
+            <p>
+              My toolkit includes SQL, Python, BI tools, and a practical approach to statistics.
+              Whether it is an executive dashboard or a root-cause deep dive, I aim for clarity,
+              reproducibility, and measurable impact.
+            </p>
+          </div>
+          <aside class="card profile-card" aria-label="Profile summary">
+            <div class="avatar" aria-hidden="true">A</div>
+            <p class="role">Data Analyst</p>
+            <p class="meta">Analytics · SQL · Python · BI</p>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Arjun Portfolio Website.</p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

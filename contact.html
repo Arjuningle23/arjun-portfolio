@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Arjun — Data Analyst." />
+    <title>Contact | Arjun</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <nav class="nav-inner" aria-label="Primary">
+          <a class="logo" href="index.html">Arjun<span>.</span></a>
+          <div class="nav-links">
+            <a href="skills.html#skills" target="_blank" rel="noopener noreferrer">Skills</a>
+            <a href="skills.html#projects" target="_blank" rel="noopener noreferrer">Projects</a>
+            <a href="certificates.html" target="_blank" rel="noopener noreferrer">Certificates</a>
+            <a href="contact.html" target="_blank" rel="noopener noreferrer" aria-current="page">Contact me</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section aria-labelledby="contact-heading">
+          <h1 class="section-title" id="contact-heading">Contact me</h1>
+          <p class="form-intro">
+            Share a short note about your project or role. I typically respond within a few business
+            days. For production, wire this form to a service like Formspree, Netlify Forms, or your
+            own API.
+          </p>
+
+          <div id="form-success" class="form-success" role="status" aria-live="polite"></div>
+
+          <form id="contact-form" class="form-card" novalidate>
+            <div class="form-group" data-field="name">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" />
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group" data-field="email">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" />
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group" data-field="subject">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" autocomplete="off" />
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group" data-field="message">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5"></textarea>
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="btn">Send message</button>
+          </form>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Arjun Portfolio Website.</p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
